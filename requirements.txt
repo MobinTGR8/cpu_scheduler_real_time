@@ -1,0 +1,7 @@
+# Standard library only is needed to run the core simulator (Tkinter, csv).
+# PDF export (Export Report / Export Comparison buttons) needs reportlab:
+reportlab>=4.0
+
+# Live System Monitor tab (real-time CPU/RAM, process table, nice-value
+# priority control) needs psutil:
+psutil>=5.9
